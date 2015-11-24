@@ -4,11 +4,11 @@ libHSPlasma is a multi-purpose library and toolkit for dealing with file and net
 
 ## Binary Releases for Windows
 - Plasma command-line tools:
-  - [Plasma_r972.zip](https://googledrive.com/host/0B0Ak3L5nytOTR1ZIaV9abnJ1WjQ/Plasma_r972.zip) - Aug 8, 2014
-  - [Plasma_r932.zip](http://googledrive.com/host/0B0Ak3L5nytOTR1ZIaV9abnJ1WjQ/Plasma_r932.zip) - July 15, 2013 (Last version compatible with Windows XP)
+  - [Plasma_r972.zip](https://github.com/H-uru/libhsplasma/releases/download/r972/Plasma_r972.zip) - Aug 8, 2014
+  - [Plasma_r932.zip](https://github.com/H-uru/libhsplasma/releases/download/r932/Plasma_r932.zip) - July 15, 2013 (Last version compatible with Windows XP)
 - PlasmaShop 3.0 BETA installer:
-  - [Setup-PS30-Beta-r237.exe](https://googledrive.com/host/0B0Ak3L5nytOTR1ZIaV9abnJ1WjQ/Setup-PS30-Beta_r237.exe) - Aug 8, 2014
-  - [Setup-PS30-Beta-r233.exe](http://googledrive.com/host/0B0Ak3L5nytOTR1ZIaV9abnJ1WjQ/Setup-PS30-Beta_r233.exe) - July 15, 2013 (Last version compatible with Windows XP)
+  - [Setup-PS30-Beta-r237.exe](https://github.com/H-uru/PlasmaShop/releases/download/r237/Setup-PS30-Beta_r237.exe) - Aug 8, 2014
+  - [Setup-PS30-Beta-r233.exe](https://github.com/H-uru/PlasmaShop/releases/download/r233/Setup-PS30-Beta_r233.exe) - July 15, 2013 (Last version compatible with Windows XP)
 
 ## Related Projects
 - [PlasmaShop](http://github.com/H-uru/PlasmaShop): Graphical tools for editing Plasma data
